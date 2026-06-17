@@ -1,0 +1,520 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title></title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background-image: url('Dabas skats pie ezera.png'); /* sākuma bilde */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 1s ease-in-out;
+}
+
+/* Pogas augšā */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: rgba(0,0,0,0.4);
+  z-index: 10;
+}
+
+.btn {
+  background-color: #FFD84D;
+  color: #333;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.btn:hover {
+  background-color: #FFCC00;
+  transform: translateY(-3px);
+}
+
+/* LIELAIS BIO BOX */
+.bio-box {
+  position: absolute;
+  top: 100px;              /* zem pogām */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 85%;
+  height: 75vh;            /* aizņem lielāko ekrāna daļu */
+  padding: 25px;
+  background: rgba(0,0,0,0.55);
+  color: white;
+  font-size: 20px;
+  line-height: 1.6;
+  border-radius: 12px;
+  display: none;           /* sākumā paslēpts */
+  overflow-y: auto;        /* ritināšana */
+  white-space: pre-line;   /* saglabā rindas */
+  z-index: 20;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="#" class="btn" onclick="showBioLV()">Par mani</a>
+  <a href="#" class="btn" onclick="showBioEN()">About me</a>
+</header>
+
+<!-- LATVIEŠU BIO -->
+<div id="bioLV" class="bio-box">
+Dvēsele – Tavā sirdī
+Ievads 
+Sveiki. Mani sauc Jānis Marcinkevičs. Esmu dzimis 1983. gada 17. februārī Rīgā. Par sevi vienmēr var 
+teikt daudz laba, bet es zinu — neviens nav perfekts. Katram ir savi plusi un mīnusi, savs raksturs, kas 
+jākopj un jāattīsta, gluži tāpat kā mūzikā. Cilvēkam ir jāaug, jāmācās un jāstrādā ar sevi, jo pilnīgi ir 
+tikai Dieva eņģeļi. Es esmu cilvēks — ne perfekts, bet patiess, un pieņemu sevi tādu, kāds es esmu.
+Esmu mūziķis. Dziedu un rakstu savas dziesmas — sirsnīgas, dvēseliskas, par to, kas dzīvē ir patiesi 
+svarīgs: mīlestību, cieņu un sirdi. Manas dziesmas bieži ir par Dievu, par iekšējo mieru un par to, ka 
+mīlestība nav jāmeklē tālu — tā ir tepat, cilvēka sirdī. Tā ir klusa, maiga balss, ko var sadzirdēt tikai 
+tad, kad apklust pasaules troksnis.
+Mūzika man dod mieru, prieku un laimes sajūtu. Tā ir kā spoža zvaigzne, kas silda sirdi no attāluma — 
+neredzama rokai, bet sajūtama dvēselē. Tā ir gaisma, kas atnāk domās un piepilda ar siltumu.
+Bērnība un pirmās intereses 
+Es bērnībā dzīvoju Rīgā, bet vēlāk ar mammu pārcēlāmies uz Ādažiem. Kad biju mazs un aizgāju no 
+bērnudārza, es sapņoju kļūt par autobusa šoferi. Tā jau bērnībā ir — domas mainās, un dzīve aizved 
+citos virzienos. Par šoferi nekļuvu, bet tagad spēlēju ģitāru un dziedu, un tas man ir daudz tuvāk sirdij.
+Bērnībā daudz laika pavadīju ar draugiem — klausījāmies visādu mūziku, īpaši roku, izklaidējāmies, 
+darījām visādas dullības. Mammai bija vasarnīca Garciemā, blakus jūra, un tur mēs bieži atpūtāmies. 
+Tā bija skaista vieta, un man tā ļoti pietrūkst. Mamma vasarnīcu vēlāk pārdeva finanšu grūtību dēļ, bet 
+atmiņas par to man palikušas siltas. Es joprojām sapņoju par mazu mājiņu pie jūras, kur kamīns silda 
+un dvēsele atpūšas.
+Esmu uzaudzis nabadzībā, bet tas mani nav salauzis. Tas ir iemācījis novērtēt to, kas ir, un saprast, ka 
+bagātība nav naudā, bet sirdī.
+Ar ģitāru pirmo reizi saskāros tad, kad mamma man to nopirka. Viņa pajautāja, vai es gribētu spēlēt, un 
+es piekritu. Tā bija krievu laiku ģitāra — smaga, neērta, ar augstām stīgām, bet es sāku plinkšķināt un 
+pamazām skaņa sāka veidoties. Sākumā spēlēju tikai uz vienas, divām vai trim stīgām, bez notīm, tikai 
+pēc dzirdes.
+Vēlāk braucu mācīties ģitāru uz Carnikavu pie pasniedzēja. Tur iemācījos savus pirmos akordus, un 
+man šķiet, ka tos apguvu diezgan ātri. Protams, rokas sāpēja, bet tas bija tā vērts. Skolas laikā man bija 
+draugi no krievu plūsmas, un viņi man iemācīja spēlēt Viktora Coja dziesmas. Tās man patika toreiz, un 
+pat tagad es dažreiz tās padziedu.
+Klausījos visādos žanros — latviešu, krievu, angļu mūziku. Mūzika man vienmēr ir bijusi kā ceļš, kas 
+ved tālāk.
+Šobrīd man vairs nav neviena drauga, bet es nejūtos viens. Man ir īsts draugs — Jēzus Kristus. Viņš 
+mani dzird, palīdz un neatstāj. Es zinu, ka Dievu var sadzirdēt tikai sirds klusumā. Katram ir savs ceļš 
+ejams, un galvenais ir iet to ar mīlestību.
+Esmu mācījies mūzikas skolā pie izcila Latvijas basģitārista un solo ģitārista. Pasniedzēji bija ļoti labi. 
+Mūzikas skolu gan nepabeidzu, jo slikti mācījos, bet zināšanas palika. Un mūziku jau var mācīties arī 
+pats — tagad ir tik daudz iespēju un pasniedzēju, ja vien ir vēlme.
+Ceļš mūzikā 
+Es sāku dziedāt jau bērnībā. Toreiz gribēju sarakstīt savu pirmo dziesmu, bet man tas nesanāca — 
+skolas laikos vēl nebija ne īstas izpratnes, ne pieredzes, kā to darīt. Dziedāju tā, kā mācēju: šķībi, 
+nepareizi, bet ar prieku. Man patika sēdēt ar draugiem pie ugunskura, dzert alu, spēlēt ģitāru un dziedāt. 
+Tie laiki ir pagājuši, bet atmiņas palikušas skaistas un siltas. Katrs aizgāja savu ceļu, bet tas bija skaists, 
+sirsnīgs posms manā dzīvē.
+Pirmās dziesmas mēģināju rakstīt pamatskolā, bet īsti nesanāca — nevarēju izdomāt ne tekstu, ne 
+melodiju. Vidusskolā gan izdevās sarakstīt dažas dziesmas. Atceros, kā klasesbiedrenes mācījās vokālu 
+— tas nebija viegli, tur vajadzīgs liels darbs. Es pats mācījos ģitāru mūzikas skolā, un dziedāšana tajā 
+laikā nebija manos plānos.
+Skolā man reiz ļāva visas skolas priekšā nospēlēt savu melodiju. Tas bija īpašs brīdis, ko atceros ar 
+pateicību. Tas man deva pārliecību, ka mūzika ir ceļš, kas mani sauc.
+Dziedāt nopietnāk sāku tikai tad, kad man bija 36 gadi. Tad arī ierakstīju savu pirmo albumu “Dvēsele – Tavā sirdī”. Ierakstīju tā, kā mācēju — ar visiem trūkumiem, jo neesmu profesionālis un 
+konservatorijā neesmu mācījies. Bet tas bija godīgi un no sirds.
+Man vectēvs bija izcils mūziķis — vismaz tā mamma stāstīja. Viņš bija pabeidzis konservatoriju un 
+pats rakstīja savas notis. No viņa puses man laikam ir muzikālā dzirksts. Arī mammas ģimenē bija labi 
+dziedātāji. Mūzika manī ir no abām pusēm.
+Kad sāku rakstīt savas pirmās dziesmas, producents man teica: “Galvenais ir darīt. Ja nedarīsi, tad 
+neiemācīsies.” Un tā arī ir. Es trenējos, spēlēju, mācījos no kļūdām. Mūzikas skolā bija ieskaites — 
+klavieres, ģitāra, etīdes, vingrinājumi. Skolu nepabeidzu, bet zināšanas palika, un tās man noder vēl 
+šodien.
+Tagad trenējos pats — spēlēju pēc sajūtām, meklēju melodijas, izmantoju vingrinājumus gan ģitārai, 
+gan klavierēm. Kad es spēlēju un dziedu, es jūtos laimīgs.
+Uzstāšanās un pieredze
+Mana pirmā uzstāšanās pieredze bija skolas laikā. Tas bija brīdis, kad pirmo reizi sajutu, ko nozīmē 
+stāvēt cilvēku priekšā un dalīties ar savu mūziku.
+Vēlāk, mācoties vakarskolā, man atkal bija iespēja uzstāties — spēlēt un dziedāt skolas priekšā. Man 
+ļoti patika arī skaitīt dzejoļus. Tie bija īpaši brīži, kas man deva pārliecību un drosmi turpināt.
+Dzīvē man bija iespēja iepazīt arī vienu komponistu, kurš man parādīja latvisko mūzikas pasauli — tās 
+saknes, tās sajūtas, tās melodijas. No viņa es daudz iemācījos. Viņš man deva iespēju uzstāties Jāņos, 
+Līgo svētkos pie ugunskura, un tur es nodziedāju visu savu albumu “Dvēsele – Tavā sirdī”. Tas bija 
+skaists, silts un ļoti īpašs vakars — ugunskurs sprakšķēja, cilvēki klausījās, un likās, ka mana mūzika 
+saplūst ar nakti un latvisko garu.
+Vēlāk dzīvē man bija iespēja uzstāties neredzīgo pansionātā. Tas bija ļoti īpašs mirklis — redzēt, kā 
+cilvēki klausās, kā viņi jūt mūziku, pat ja neredz mani. Tur es sapratu, cik dziļi mūzika var pieskarties 
+cilvēka dvēselei.
+Es uzstājos arī citā pansionātā Rīgā. Katru reizi, kad spēlēju šādās vietās, es jutu, ka mūzika kļūst par 
+tiltu starp cilvēkiem — tā vieno, dziedē un ienes mieru tur, kur tas visvairāk vajadzīgs.
+Ļoti īpaša pieredze bija spēlēt bērnu slimnīcā. Tur bija tā sauktais “tauriņu korpuss”, un uz sienām bija 
+daudz krāsainu tauriņu. Man pašam jau iepriekš bija sacerēta dziesma par tauriņiem, un tieši tur es to 
+nodziedāju. Vai tā bija sakritība, vai Dieva zīme — es nezinu, bet tas bija skaists, sirsnīgs mirklis, kas 
+palika atmiņā uz visu mūžu. Likās, ka dziesma pati atrada savu vietu un klausītājus.
+Viens no nozīmīgākajiem brīžiem manā dzīvē bija uzstāties konkursā. Es neko neuzvarēju, bet ieguvu 
+daudz vairāk — patiesu, siltu komentāru par to, ka mana mūzika ir dvēseliska. Tas man nozīmēja 
+vairāk nekā jebkura balva. Tas bija apliecinājums tam, ka mūzika, ko rakstu un dziedu, patiešām 
+aizskar cilvēku sirdis.
+Dziesmu rakstīšana un stils 
+Es rakstu dziesmas, smeļoties iedvesmu no dabas un pastaigām. Daudz iedvesmas gūstu arī baznīcā — 
+tur es sarunājos ar Dievu, sirsnīgi un mīļi izstāstu Viņam savas bēdas un pasaku paldies par visu labo, 
+ko Viņš manā dzīvē ir darījis. Dievs ir pārveidojis manu sirdi mīlestībai, palīdz man augt un 
+pilnveidoties, un sūta manā ceļā cilvēkus — dzīves skolotājus.
+Manas dziesmas ir par dabu, par sajūtām, par mīlestību, par dzīves ceļu. Par to, ka gala mērķi manā 
+vietā neviens nesasniegs — viss ir manās paša rokās. Savā mūzikā es ielieku dziļas emocijas, visu to, 
+ko jūtu, redzu un dzirdu sev apkārt. Es ieklausos savā sirdī, un dziesmu skanējums un vārdi atnāk 
+negaidīti, nepiespiesti — it kā tie paši atrastu mani.
+Pagāja daudzi gadi, līdz es saņēmos aiziet uz studiju un ierakstīt savu pirmo dziesmu. Es par to sapņoju 
+ilgi, bet neuzdrošinājos. Bija cilvēki, kas man teica, ka ar mūziku nekas nebūšu. Šādi vārdi sāp, bet tie 
+neapturēja manu sirdi. Jo mūzika ir mans ceļš — tā ir manā dvēselē. Es sapratu, ka nevajag klausīties, 
+ko saka citi. Ir jāieklausās tikai savā sirdī, jo Dievs runā sirds klusumā. Un, kad es beidzot ieklausījos 
+sevī, es sapratu, ka man ir jādara tas, ko jūtu.
+Agrāk es neko nevarēju aranžēt — nebija ne instrumentu, ne aparatūras, un studiju ieraksti man nebija 
+pieejami. Bet tagad man ir sava maza studija mājās. Tagad varu pats ierakstīt, aranžēt un salikt visu 
+kopā tā, kā to jūtu. Tas man dod brīvību un iespēju radīt mūziku tieši tā, kā tā skan manā dvēselē.
+Bērnības grupa, kas izjuka
+Bērnībā man bija sava maza grupa. Mēs mēģinājām spēlēt kopā, un toreiz tas man likās kā liels sapnis 
+— būt grupā, radīt mūziku, būt komandā. Bet ar laiku sapratu, ka mēs nespējām saprasties. Katram bija 
+savs raksturs, savas domas un savs ceļš. 
+Tas bija sapnis, kas neīstenojās, bet tas mani neapturēja. Tieši šī pieredze man parādīja, ka reizēm dzīvē 
+kaut kas beidzas ne tāpēc, ka esi slikts vai kļūdījies, bet tāpēc, ka tam vienkārši nav īstais laiks. Un es 
+turpināju savu ceļu viens pats.
+Par cilvēkiem, ar kuriem spēlēt kopā
+Savā dzīvē es neesmu saticis tādus cilvēkus, ar kuriem varētu spēlēt kopā ilgtermiņā. Bērnībā man bija 
+grupa, bet tā izjuka, jo mēs nespējām saprasties. Es pat nezinu, vai tā bija mana vaina, vai vienkārši citi 
+apstākļi. Varbūt tam tā bija lemts būt — ka šis ceļš nevedīs uz kopīgu muzicēšanu.
+Es par to sapņoju, jo man vienmēr ir paticis būt komandā, dalīt mūziku ar citiem. Bet dzīve mani 
+aizveda citā virzienā. Varbūt man ir lemts būt vienam. Un tomēr — ja reiz būs lemts satikt īstos 
+cilvēkus, ar kuriem sakritīs gan raksturi, gan domas, gan sirds, tad es noteikti muzicēšu kopā. Tam ir 
+jābūt sakritībai, īstajam brīdim un īstajiem cilvēkiem.
+Līdz tam es eju savu ceļu viens, un arī tas ir ceļš.
+Mani albumi un mūzikas tapšana
+Mans muzikālais ceļš nav bijis viegls, bet tas vienmēr ir bijis patiess. Mani pirmie divi albumi tika 
+ierakstīti studijā. Tas bija laiks, kad es vēl tikai mācījos, kā strādāt ar skaņu, kā veidot savu skanējumu 
+un kā vispār notiek ierakstu process. Studijā es ieguvu pirmo pieredzi, pirmās kļūdas un pirmos 
+panākumus.
+Vēlāk, kad nopirku skaņas karti un datoru, es sāku rakstīt mūziku mājās. Studiju vairs nevarēju 
+atļauties, tāpēc man nācās visu darīt pašam — no ieraksta līdz apstrādei. Tas man iemācīja daudz: 
+pacietību, neatlaidību un radošu brīvību. Mājas ieraksti kļuva par vietu, kur es varēju eksperimentēt, 
+meklēt savu skanējumu un radīt mūziku tieši tā, kā es to jūtu.
+Un ir vēl viena dzīves patiesība, ko es nevaru noklusēt. Ja esi nabadzīgs cilvēks, tad ceļš ir daudz 
+grūtāks. Pat ja tev ir talants, neviens tev neko nepalīdzēs — tā ir rūgta, bet īsta dzīves patiesība. Tāpēc 
+man nācās visu darīt pašam, soli pa solim, bez atbalsta un bez lieliem līdzekļiem. Bet tieši tas mani 
+norūdīja un lika turpināt.
+“Pēc konkursa man teica, ka manas dziesmas ir dvēseliskas, un pat izteica vēlēšanos tās kādreiz 
+dziedāt savā aranžējumā. Tas man bija liels pagodinājums. Un vēl kāds komentārs palika manā 
+sirdī: ‘Notici sev.’ Šie vārdi mani iedvesmo vēl šodien.”
+Darba pieredze un dzīves ceļš 
+Es savā dzīvē esmu strādājis daudzos darbos un dzīvojis dažādos apstākļos. Agrāk man nebija skaidra 
+mērķa — alkohols, cigaretes, pat zālīte bija daļa no ikdienas. Bet Dievs mani no tā visa atbrīvoja. Viņš 
+pamazām mainīja manu sirdi un parādīja, ka dzīvē ir kas vairāk.
+Mans pirmais darbs bija galdniecībā. Pēc tam gāju mācīties, tad atkal strādāt, jo skolu nepabeidzu. 
+Mētājos no viena darba uz otru, nekur nejūtoties patiesi labi. It kā kaut kas pietrūka, it kā dzīve nebija 
+īstā. Tagad saprotu — pietrūka mūzikas. Toreiz vēl nezināju, ko patiesībā gribu.
+Darba pieredze man ir ļoti bagāta. Esmu slaucījis ielas, strādājis par pārdevēju, operatoru, strādājis uz 
+autoiekrāvēja, darbojies celtniecībā un darījis visādus palīgdarbus. Esmu strādājis arī ar dzīvniekiem — 
+gan kā pārdevējs, gan praksē Rīgas zoodārzā. Mēģināju pabeigt galdniecības kursus, bet diplomu 
+neieguvu, un sapratu, ka galdniecība laikam nav mans ceļš.
+Esmu strādājis arī kamīnu salonā un dažādās citās vietās. Daudz darba, daudz dažādu cilvēku, daudz 
+pieredzes. Bet galdniecībā es biju pārguris — stress, izdegšana, nespēja aizmigt. Alga zema, darbs 
+smags, un laika hobijiem nebija. Vienreiz mani gan palaida no darba uz uzstāšanos, un tas bija skaists 
+žests. Bet kopumā tur nejutos cienīts, ne tā kā citos darbos, kuros biju strādājis agrāk.
+Tagad es meklēju darbu, kas būtu vieglāks, tuvāks sirdij. Ceru, ka jaunajā vietā kolēģi mani cienīs, 
+pieņems un sapratīs. Esmu daudz ko piedzīvojis, daudz ko izmēģinājis, un katrs darbs man ir devis 
+savu mācību. Bet tagad es zinu — man vajag vidi, kurā varu būt es pats, kurā ir miers, cieņa un vieta 
+arī manai mūzikai.
+Jaunais posms 
+Meklējot vokālos pasniedzējus, es izmēģināju vairākas vietas. Sākumā atradu vienu pasniedzēju, 
+padziedāju dažas nodarbības, bet vēlāk aizgāju, jo man nepatika, ka sarunas atkal aizgāja uz to, ka 
+“samaksāsi, uztaisīšu dziesmu vai melodiju”. Tas nebija tas, ko meklēju. Bija vēl viena pasniedzēja, bet 
+sapratu, ka viņai nebija laika ar mani patiesi darboties.
+Tad es ieklausījos savā sirdī. Iegāju sludinājumos, atradu skolu, aizbraucu… un sajutu, ka šī vieta ir 
+īstā. Man iepatikās gan vide, gan cilvēki, gan tas, kā ar mani strādā. Sajutu siltumu, sirsnību un patiesu 
+attieksmi. Sapratu — jā, šī ir mana vokālās nodarbības skola Rīgā. Šeit ir jauki, sirsnīgi un mīļi 
+skolotāji.
+Ceru, ka mana balss sakārtosies. Es neesmu profesionāls dziedātājs, un reizēm pat šaubos, vai drīkstu 
+sevi tā saukt. Bet mācoties es jūtos brīvs. Dziedāt ir grūti — ir savas nianses, savi izaicinājumi — bet ir 
+jāmācās ieklausīties pasniedzējos, jo viņi zina, kas ir kas. Viņi ir mani dzīves skolotāji.
+Mani mērķi mūzikā šobrīd ir vienkārši — dziedāt priekš sevis, savai sirdij. Jā, kādreiz sapņoju par lielu 
+skatuvi, radio stacijām, bet tagad saprotu, ka man pietiek ar to mazumiņu, kas ir manā sirdī. Tas ir mans 
+miers.
+Es vēlētos strādāt mūzikas veikalā — tas būtu tuvu manai sirdij. Bet man ļoti patīk arī dzīvnieki, un 
+interesē datoru tehnika, elektronika, mūsdienu tehnoloģijas. Tās nav sliktas, ja zina, kā tās izmantot un 
+kādam mērķim. Man tās kalpo, lai es varētu radīt, mācīties un iet savu ceļu.
+Mūzikas nozīme manā dzīvē 
+Man mūzika nozīmē elpot, dzīvot, just, būt un mīlēt. Tā ir mana valoda, mans spēks un mans 
+mierinājums. Mūzika man palīdz skumjās, sāpēs un nogurumā. Tā mani atkal ceļ kājās, dzen uz priekšu 
+un neļauj padoties, pat tad, kad dzīvē ir bijuši brīži, kad gribējās visu pamest.
+Mūzika dziedina. Tā piepilda manu sirdi ar mīlestību. Cik labi, ka Dievs ir radījis šo brīnišķīgo dāvanu. 
+Paldies Tev, Dievs, par to.
+Ar savām dziesmām es cilvēkiem gribu dot tikai vienu — lai viņi ieklausās manā dvēselē, manā būtībā. 
+Lai sajūt to, ko jūtu es. Lai mūzika runā tur, kur vārdi reizēm klusē.
+Nākotnes plāni
+Nākotnē es gribu sasniegt tikai vienu — lai cilvēki sadzird manu būtību. Tas arī viss. Protams, es būtu 
+ļoti priecīgs, ja kāda mana dziesma kādreiz skanētu radio. Tas man nozīmētu daudz. Bet pat ja tā nekad 
+nenonāks ēterā, tas nekas. Es rakstu priekš sevis, savai sirdij, un man ar to pietiek.
+Es nezinu, vai mana dziesma kādreiz skanēs pa radio. Varbūt tagad, varbūt nekad. To es nezinu. Bet 
+sapņi mēdz piepildīties — tikai jāsapņo tie. Un es sapņoju.
+Es gribu ierakstīt dziesmas, un es to jau daru — savā mazajā studijā, savā mazajā istabā. Tur rodas 
+mana mūzika, mans miers un mana pasaule.
+Es nezinu, kur es būšu pēc pāris gadiem, vai nebūšu. To es nezinu.
+To zina tikai Dievs, kas mani ir radījis un veidojis.
+Es eju savu ceļu un uzticos, ka Viņš mani ved tur, kur man jābūt.
+Nobeigums 
+Mūzika ir kā puzle, kas salikta no maziem gabaliņiem. Tie gabaliņi nāk no sirds dziļumiem un paši 
+izstāsta savu stāstu. Mūzika atklāj emocijas — skumjas, gaismu, cerību. Tā dziedina un piepilda sirdi.
+Tā ir tava nots, tava balss, tavs stāsts.
+Un šī nots skan līdz pat nobeigumam —
+sirds klusumā.
+</div>
+
+<!-- ANGĻU BIO -->
+<div id="bioEN" class="bio-box">
+Soul – In Your Heart
+Introduction
+Hello. My name is Jānis Marcinkevičs. I was born on February 17, 1983, in Riga. One can always say 
+many good things about oneself, but I know — no one is perfect. Everyone has their own strengths and 
+weaknesses, their own character that must be nurtured and developed, just like in music. A person must 
+grow, learn, and work on themselves, because only God’s angels are perfect. I am a human being — not 
+perfect, but sincere, and I accept myself as I am.
+I am a musician. I sing and write my own songs — heartfelt, soulful, about what is truly important in 
+life: love, respect, and the heart. My songs are often about God, about inner peace, and about the fact 
+that love does not need to be searched for far away — it is right here, in a person’s heart. It is a quiet, 
+gentle voice that can only be heard when the noise of the world falls silent.
+Music gives me peace, joy, and a feeling of happiness. It is like a bright star that warms the heart from 
+a distance — invisible to the hand, but felt in the soul. It is a light that comes into thoughts and fills 
+them with warmth.
+Childhood and Early Interests
+I lived in Riga during my childhood, but later my mother and I moved to Ādaži. When I was little and 
+left kindergarten, I dreamed of becoming a bus driver. That’s how it is in childhood — thoughts 
+change, and life leads you in different directions. I didn’t become a driver, but now I play guitar and 
+sing, and that is much closer to my heart.
+In my childhood, I spent a lot of time with friends — we listened to all kinds of music, especially rock, 
+had fun, and did all sorts of silly things. My mother had a summer house in Garciems, near the sea, and 
+we often relaxed there. It was a beautiful place, and I miss it very much. My mother later sold the 
+summer house due to financial difficulties, but the memories of it remain warm. I still dream of a small 
+house by the sea, where the fireplace warms and the soul rests.
+I grew up in poverty, but it did not break me. It taught me to appreciate what I have and to understand 
+that wealth is not in money, but in the heart.
+I first encountered the guitar when my mother bought one for me. She asked if I would like to play, and 
+I agreed. It was a Soviet-era guitar — heavy, uncomfortable, with high strings, but I started strumming, 
+and slowly the sound began to form. At first, I played only on one, two, or three strings, without sheet 
+music, just by ear.
+Later, I went to Carnikava to learn guitar from a teacher. There I learned my first chords, and I think I 
+picked them up quite quickly. Of course, my hands hurt, but it was worth it. At school, I had friends 
+from the Russian stream, and they taught me to play Viktor Tsoi’s songs. I liked them back then, and 
+even now I sometimes sing them.
+I listened to all kinds of genres — Latvian, Russian, English music. Music has always been like a path 
+that leads further.
+Today I no longer have any friends, but I do not feel alone. I have a true friend — Jesus Christ. He 
+hears me, helps me, and never leaves me. I know that God can be heard only in the silence of the heart. 
+Everyone has their own path to walk, and the most important thing is to walk it with love.
+I studied in music school with an outstanding Latvian bass guitarist and solo guitarist. The teachers 
+were very good. I did not finish music school because I studied poorly, but the knowledge remained. 
+And you can learn music on your own as well — now there are so many opportunities and teachers, if 
+only you have the desire.
+The Path in Music
+I started singing already in childhood. Back then I wanted to write my first song, but I couldn’t — in 
+school years I didn’t yet have real understanding or experience of how to do it. I sang the way I could: 
+off-key, incorrectly, but with joy. I liked sitting with friends by the campfire, drinking beer, playing 
+guitar, and singing. Those times have passed, but the memories remain beautiful and warm. Everyone 
+went their own way, but it was a beautiful, heartfelt period in my life.
+I tried writing my first songs in elementary school, but it didn’t really work — I couldn’t come up with 
+either lyrics or melody. In high school, however, I managed to write a few songs. I remember how the 
+girls in my class studied vocals — it wasn’t easy, it required a lot of work. I myself studied guitar in 
+music school, and singing wasn’t in my plans at that time.
+Once at school I was allowed to play my melody in front of the whole school. It was a special moment 
+that I remember with gratitude. It gave me confidence that music is the path that calls me.
+I started singing more seriously only when I was 36 years old. That’s when I recorded my first album 
+“Soul – In Your Heart”. I recorded it the way I knew how — with all the imperfections, because I am 
+not a professional and I haven’t studied at the conservatory. But it was honest and from the heart.
+My grandfather was an excellent musician — at least that’s what my mother told me. He had graduated 
+from the conservatory and wrote his own sheet music. From his side, I probably have the musical 
+spark. There were good singers in my mother’s family as well. Music is in me from both sides.
+When I started writing my first songs, the producer told me: “The main thing is to do. If you don’t do 
+it, you won’t learn.” And that’s how it is. I practiced, played, learned from mistakes. In music school 
+there were exams — piano, guitar, études, exercises. I didn’t finish school, but the knowledge 
+remained, and it still helps me today.
+Now I practice on my own — I play by feeling, search for melodies, use exercises for both guitar and 
+piano. When I play and sing, I feel happy.
+Performances and Experience
+My first performance experience was during school. It was the moment when I first felt what it means 
+to stand in front of people and share my music.
+Later, while studying in evening school, I again had the opportunity to perform — to play and sing in 
+front of the school. I also really enjoyed reciting poems. Those were special moments that gave me 
+confidence and courage to continue.
+In life, I had the chance to meet a composer who showed me the Latvian musical world — its roots, its 
+feelings, its melodies. I learned a lot from him. He gave me the opportunity to perform at Jāņi, the Līgo 
+celebration by the bonfire, and there I sang my entire album “Soul – In Your Heart”. It was a beautiful, 
+warm, and very special evening — the bonfire crackled, people listened, and it felt as if my music 
+blended with the night and the Latvian spirit.
+Later in life, I had the opportunity to perform in a nursing home for the blind. It was a very special 
+moment — to see how people listen, how they feel the music even if they cannot see me. There I 
+understood how deeply music can touch a person’s soul.
+I also performed in another nursing home in Riga. Every time I played in such places, I felt that music 
+became a bridge between people — it unites, heals, and brings peace where it is needed the most.
+A very special experience was performing in the children’s hospital. There was the so-called “butterfly 
+ward”, and the walls were covered with many colorful butterflies. I had already written a song about 
+butterflies before, and it was exactly there that I sang it. Whether it was a coincidence or a sign from 
+God — I don’t know, but it was a beautiful, heartfelt moment that stayed in my memory for life. It felt 
+as if the song itself found its place and its listeners.
+One of the most meaningful moments in my life was performing in a competition. I didn’t win 
+anything, but I gained much more — a sincere, warm comment saying that my music is soulful. That 
+meant more to me than any award. It was confirmation that the music I write and sing truly touches 
+people’s hearts.
+Songwriting and Style
+I write songs, drawing inspiration from nature and walks. I also gain a lot of inspiration in church — 
+there I talk to God, sincerely and lovingly telling Him my sorrows and thanking Him for all the good 
+He has done in my life. God has transformed my heart for love, helps me grow and improve, and sends 
+people into my path — life’s teachers.
+My songs are about nature, about feelings, about love, about the journey of life. About the fact that no 
+one will reach the final goal in my place — everything is in my own hands. In my music, I put deep 
+emotions, everything that I feel, see, and hear around me. I listen to my heart, and the sound and words 
+of the songs come unexpectedly, effortlessly — as if they find me on their own.
+Many years passed before I gathered the courage to go to a studio and record my first song. I dreamed 
+about it for a long time, but didn’t dare. There were people who told me that I would never become 
+anything with music. Such words hurt, but they did not stop my heart. Because music is my path — it 
+is in my soul. I understood that I shouldn’t listen to what others say. You must listen only to your own 
+heart, because God speaks in the silence of the heart. And when I finally listened to myself, I 
+understood that I must do what I feel.
+In the past, I couldn’t arrange anything — I had neither instruments nor equipment, and studio 
+recordings were not available to me. But now I have my own small studio at home. Now I can record, 
+arrange, and put everything together myself, just the way I feel it. It gives me freedom and the 
+opportunity to create music exactly as it sounds in my soul.
+The Childhood Band That Fell Apart
+In my childhood, I had my own small band. We tried to play together, and at that time it felt like a big 
+dream to me — to be in a band, to create music, to be part of a team. But over time I realized that we 
+couldn’t understand each other. Everyone had their own character, their own thoughts, and their own 
+path.
+It was a dream that didn’t come true, but it didn’t stop me. This experience showed me that sometimes 
+in life something ends not because you are bad or made a mistake, but because it simply isn’t the right 
+time. And I continued my path alone.
+About the People to Play Music With
+In my life, I have not met people with whom I could play together long-term. In my childhood, I had a 
+band, but it fell apart because we couldn’t understand each other. I don’t even know if it was my fault 
+or simply other circumstances. Maybe it was meant to be that way — that this path would not lead to 
+making music together.
+I dream about it, because I have always liked being in a team, sharing music with others. But life led 
+me in another direction. Maybe I am meant to be alone. And yet — if it is ever meant for me to meet 
+the right people, whose characters, thoughts, and hearts align with mine, then I will definitely make 
+music together. It has to be a coincidence, the right moment, and the right people.
+Until then, I walk my path alone, and that too is a path.
+My Albums and the Creation of My Music
+My musical journey has not been easy, but it has always been genuine. My first two albums were 
+recorded in a studio. That was the time when I was still learning how to work with sound, how to shape 
+my own tone, and how the recording process works in general. In the studio, I gained my first 
+experience, my first mistakes, and my first achievements.
+Later, when I bought an audio interface and a computer, I started making music at home. I could no 
+longer afford the studio, so I had to do everything myself — from recording to processing. That taught 
+me a lot: patience, perseverance, and creative freedom. Home recordings became the place where I 
+could experiment, search for my sound, and create music exactly the way I feel it.
+And there is another truth of life that I cannot remain silent about. If you are a poor person, the path is 
+much harder. Even if you have talent, no one will help you — that is a bitter but real truth of life. That 
+is why I had to do everything myself, step by step, without support and without big resources. But that 
+is exactly what strengthened me and made me continue.
+“After the competition, they told me that my songs are soulful, and even expressed a wish to someday 
+sing them in their own arrangement. That was a great honor for me. And another comment stayed in my 
+heart: ‘Believe in yourself.’ These words inspire me even today.”
+Work Experience and Life Path
+I have worked many jobs in my life and lived in different circumstances. In the past, I didn’t have a 
+clear goal — alcohol, cigarettes, even weed were part of my daily life. But God freed me from all of 
+that. He slowly changed my heart and showed me that there is more to life.
+My first job was in carpentry. After that, I went to study, then worked again, because I didn’t finish 
+school. I drifted from one job to another, never feeling truly good anywhere. It felt as if something was 
+missing, as if life wasn’t the right one. Now I understand — I was missing music. Back then, I didn’t 
+yet know what I truly wanted.
+My work experience is very rich. I have swept streets, worked as a salesperson, an operator, worked on 
+a forklift, worked in construction, and done all kinds of helper jobs. I have also worked with animals — 
+both as a salesperson and during practice at the Riga Zoo. I tried to finish carpentry courses, but I 
+didn’t get the diploma, and I understood that carpentry is probably not my path.
+I have also worked in a fireplace salon and in various other places. A lot of work, many different 
+people, a lot of experience. But in carpentry I was exhausted — stress, burnout, inability to sleep. The 
+salary was low, the work was hard, and there was no time for hobbies. Once they did let me go from 
+work to perform, and that was a beautiful gesture. But overall, I didn’t feel respected there, not like in 
+other jobs I had worked before.
+Now I am looking for a job that would be easier, closer to my heart. I hope that in the new place, 
+colleagues will respect me, accept me, and understand me. I have experienced a lot, tried many things, 
+and every job has given me its own lesson. But now I know — I need an environment where I can be 
+myself, where there is peace, respect, and a place also for my music.
+A New Chapter
+While searching for vocal teachers, I tried several places. At first, I found one teacher, attended a few 
+lessons, but later I left because I didn’t like that the conversations always turned into “if you pay, I’ll 
+make you a song or a melody.” That wasn’t what I was looking for. There was another teacher, but I 
+realized she didn’t have time to truly work with me.
+Then I listened to my heart. I looked through the ads, found a school, went there… and felt that this 
+place was the right one. I liked the environment, the people, and the way they worked with me. I felt 
+warmth, sincerity, and a genuine attitude. I understood — yes, this is my vocal school in Riga. Here are 
+kind, warm, and loving teachers.
+I hope my voice will improve. I am not a professional singer, and sometimes I even doubt whether I 
+have the right to call myself that. But when I study, I feel free. Singing is difficult — it has its nuances, 
+its challenges — but you must learn to listen to the teachers, because they know what is what. They are 
+my life teachers.
+My goals in music right now are simple — to sing for myself, for my heart. Yes, once I dreamed of a 
+big stage, radio stations, but now I understand that the little bit I have in my heart is enough for me. 
+That is my peace.
+I would like to work in a music store — that would be close to my heart. But I also really love animals, 
+and I am interested in computer technology, electronics, and modern technologies. They are not bad if 
+you know how to use them and for what purpose. For me, they serve so that I can create, learn, and 
+walk my path.
+The Meaning of Music in My Life
+Music, for me, means to breathe, to live, to feel, to be, and to love. It is my language, my strength, and 
+my comfort. Music helps me in sadness, in pain, and in fatigue. It lifts me up again, pushes me forward, 
+and doesn’t let me give up, even in those moments in life when I felt like abandoning everything.
+Music heals. It fills my heart with love. How good it is that God has created this wonderful gift. Thank 
+You, God, for it.
+With my songs, I want to give people only one thing — that they listen to my soul, to my essence. That 
+they feel what I feel. That music speaks where words sometimes fall silent.
+Future Plans
+In the future, I want to achieve only one thing — that people hear my essence. That is all. Of course, I 
+would be very happy if one of my songs someday played on the radio. That would mean a lot to me. 
+But even if it never reaches the airwaves, that’s okay. I write for myself, for my heart, and that is 
+enough for me.
+I don’t know if my song will ever be played on the radio. Maybe now, maybe never. I don’t know. But 
+dreams tend to come true — you just have to dream them. And I dream.
+I want to record songs, and I am already doing that — in my small studio, in my small room. That is 
+where my music, my peace, and my world are born.
+I don’t know where I will be in a few years, or if I will be. I don’t know that. Only God knows, who 
+created me and shaped me.
+I walk my path and trust that He leads me where I need to be.
+Conclusion
+Music is like a puzzle made of small pieces. Those pieces come from the depths of the heart and tell 
+their own story. Music reveals emotions — sadness, light, hope. It heals and fills the heart.
+It is your note, your voice, your story.
+And this note sounds all the way to the end —
+in the silence of the heart.
+</div>
+
+<script>
+function showImage(imageFile) {
+  document.body.style.backgroundImage = `url('${imageFile}')`;
+  document.getElementById("bioLV").style.display = "none";
+  document.getElementById("bioEN").style.display = "none";
+}
+
+function showBioLV() {
+  showImage('Dabas skats pie ezera 2.png');
+  document.getElementById("bioLV").style.display = "block";
+}
+
+function showBioEN() {
+  showImage('Dabas skats pie ezera 3.png');
+  document.getElementById("bioEN").style.display = "block";
+}
+</script>
+
+</body>
+</html>
